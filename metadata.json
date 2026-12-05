@@ -1,0 +1,6 @@
+{
+  "name": "Ember Kitchen",
+  "description": "Mobile-first dark Liquid Glass restaurant ordering app with live dish customization, promo offers, favorites, built-in menu manager, and one-click WhatsApp checkout.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
